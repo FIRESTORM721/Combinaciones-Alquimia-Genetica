@@ -1,20 +1,13 @@
 # Combinaciones Alquimia Genética
 
-Versión 1.3 — aplicación web estática, adaptable a móviles.
-
-## Uso
-
-Abre `index.html` en un navegador moderno. Los datos se guardan en el almacenamiento local del navegador. Usa Exportar/Importar para crear y recuperar respaldos.
+Versión 1.4 — aplicación web progresiva (PWA).
 
 ## Publicar en GitHub Pages
 
-1. Crea el repositorio `combinaciones-alquimia-genetica`.
-2. Sube `index.html` y este `README.md` a la raíz.
-3. En Settings → Pages, selecciona Deploy from a branch, rama `main`, carpeta `/ (root)`.
+Sube el contenido de esta carpeta directamente a la raíz del repositorio (index.html, manifest.webmanifest, sw.js e icons/). Activa GitHub Pages desde Settings → Pages → Deploy from a branch → main → /(root).
 
-## Novedades V1.3
+La aplicación usa rutas relativas para funcionar tanto en el dominio raíz como en un repositorio de GitHub Pages.
 
-- Las miniaturas de los animales seleccionados aparecen en la mesa de combinación.
-- Las acciones de imagen del bestiario se agrupan en un menú compacto `⋮`.
-- Desde ese menú se puede añadir/cambiar, editar el recorte o quitar la imagen.
-- Se conserva el recorte cuadrado y se mantiene la vista ampliada al tocar la miniatura.
+## Instalación en Android
+
+Abre la URL HTTPS publicada en Chrome, espera a que cargue y se registre el service worker, y vuelve a abrir el menú de Chrome. Debe aparecer “Instalar aplicación” o “Añadir a pantalla de inicio” con opción de instalación. La disponibilidad depende de que GitHub Pages haya publicado todos los archivos y de que Chrome complete la comprobación.
